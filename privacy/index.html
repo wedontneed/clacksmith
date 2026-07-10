@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clacksmith Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Clacksmith, a local-first macOS keyboard sound utility.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f5;
+      --text: #191917;
+      --muted: #62615d;
+      --border: #d8d6cf;
+      --link: #0a63c7;
+      --panel: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141412;
+        --text: #f3f1eb;
+        --muted: #b8b4aa;
+        --border: #34332f;
+        --link: #7ab4ff;
+        --panel: #1c1b18;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(720px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    article {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: clamp(24px, 5vw, 44px);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 7vw, 3.25rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 32px 0 8px;
+      font-size: 1.1rem;
+      letter-spacing: 0;
+    }
+
+    p, ul {
+      margin: 0 0 16px;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    .updated {
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    a {
+      color: var(--link);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Clacksmith Privacy Policy</h1>
+      <p class="updated">Last updated: July 9, 2026</p>
+
+      <p>Clacksmith is a local-first macOS keyboard sound utility. It plays local sound effects in response to keyboard key down and key up events.</p>
+
+      <h2>Data Collection</h2>
+      <p>Clacksmith does not collect, sell, transmit, or share personal data. The app has no network analytics, advertising SDK, tracking SDK, cloud sync, or crash telemetry service.</p>
+
+      <h2>Keyboard Monitoring</h2>
+      <p>Clacksmith uses macOS Input Monitoring only to receive keyboard key down and key up events for local sound playback. It does not store typed text, raw key sequences, clipboard contents, window contents, documents, or the text entered into other apps.</p>
+
+      <h2>Local Storage</h2>
+      <p>Clacksmith stores app data locally on your Mac. Local storage may include:</p>
+      <ul>
+        <li>app preferences, such as volume and selected sound pack;</li>
+        <li>imported sound pack metadata;</li>
+        <li>aggregate usage counters used inside the app;</li>
+        <li>audio files you import or create as local sound packs.</li>
+      </ul>
+      <p>User-imported audio files remain local to the app container unless you choose to move or delete them outside the app.</p>
+
+      <h2>AppleScript</h2>
+      <p>Clacksmith may accept local AppleScript commands for app control. AppleScript support is local control only and is not used to transmit data.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions, contact <a href="mailto:wedontneed@gmail.com">wedontneed@gmail.com</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
