@@ -86,22 +86,23 @@
   <main>
     <article>
       <h1>Clacksmith Privacy Policy</h1>
-      <p class="updated">Last updated: July 9, 2026</p>
+      <p class="updated">Last updated: August 10, 2026</p>
 
-      <p>Clacksmith is a local-first macOS keyboard sound utility. It plays local sound effects in response to keyboard key down and key up events.</p>
+      <p>Clacksmith is a local-first macOS keyboard sound utility. It plays local sound effects when count-only key-down and key-up values maintained by macOS for the current login session change.</p>
 
       <h2>Data Collection</h2>
       <p>Clacksmith does not collect, sell, transmit, or share personal data. The app has no network analytics, advertising SDK, tracking SDK, cloud sync, or crash telemetry service.</p>
 
-      <h2>Keyboard Monitoring</h2>
-      <p>Clacksmith uses macOS Input Monitoring only to receive keyboard key down and key up events for local sound playback. It does not store typed text, raw key sequences, clipboard contents, window contents, documents, or the text entered into other apps.</p>
+      <h2>Keyboard Activity</h2>
+      <p>Clacksmith does not request Input Monitoring and does not receive keyboard events. It compares only cumulative key-down and key-up count values supplied by macOS for the current login session. The API provides no event object, key identity, key code, characters, typed text, source process, clipboard contents, window contents, documents, or event contents.</p>
+      <p>Clacksmith does not store typed text because typed text is never received.</p>
+      <p>Counter changes are used transiently and are not stored. Clacksmith does not retain key-event history, key/category counts, timestamps, or usage statistics. Build 2 deletes the obsolete local usage-statistics payload created by build 1.</p>
 
       <h2>Local Storage</h2>
       <p>Clacksmith stores app data locally on your Mac. Local storage may include:</p>
       <ul>
         <li>app preferences, such as volume and selected sound pack;</li>
         <li>imported sound pack metadata;</li>
-        <li>aggregate usage counters used inside the app;</li>
         <li>audio files you import or create as local sound packs.</li>
       </ul>
       <p>User-imported audio files remain local to the app container unless you choose to move or delete them outside the app.</p>
